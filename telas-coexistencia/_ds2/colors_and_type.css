@@ -1,0 +1,155 @@
+/* Clinicorp Design System — Colors & Type tokens
+   Source: Figma "CliniDS2" (Oct 2025 shadcn/ui 3.3+ / Tailwind v4 base)
+   Two brand lines: Clinicorp (orange) + Clinicorp IA (purple)
+*/
+
+:root {
+  /* ---------- Brand ---------- */
+  --brand-orange-100: #f9d0bc;
+  --brand-orange-200: #f6b99b;
+  --brand-orange-300: #f2996e;
+  --brand-orange-400: #f08551;
+  --brand-orange-500: #ec6726; /* Clinicorp primary */
+  --brand-orange-600: #d75e23;
+  --brand-orange-700: #a54818;
+  --brand-orange-800: #823915;
+  --brand-orange-900: #632b10;
+  --brand-orange-surface: #fdf0e9; /* soft orange tint */
+
+  --brand-purple-100: #d6b4f9;
+  --brand-purple-200: #c28ff6;
+  --brand-purple-300: #a75cf2;
+  --brand-purple-400: #9747ff; /* AI stroke accent (3457× in figma) */
+  --brand-purple-500: #7b0ceb; /* Clinicorp IA primary */
+  --brand-purple-600: #700bd6;
+  --brand-purple-700: #5709a7;
+  --brand-purple-800: #440781;
+  --brand-purple-900: #340563;
+  --brand-purple-surface: #f2e7fd;
+
+  /* ---------- Semantic (info/success/warning/danger) ---------- */
+  --info-100: #badefb;  --info-300: #6ab9f7;  --info-500: #2196f3;  --info-700: #165f97;  --info-900: #0e3f66;
+  --success-100: #c8e6c9; --success-300: #87c98a; --success-500: #4caf50; --success-600: #459f49; --success-700: #37804a; --success-900: #204a22;
+  --warning-100: #ffecb2; --warning-300: #ffd559; --warning-500: #ffc107; --warning-700: #b58905; --warning-800: #8c6a04; --warning-900: #6b5103;
+  --danger-100: #f1bfbf; --danger-300: #e27474; --danger-500: #dc5959; --danger-600: #c02b2b; --danger-700: #962121; --danger-800: #741a1a; --danger-900: #591414;
+
+  /* ---------- Neutrals (warm stone scale) ---------- */
+  --stone-50:  #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d1;
+  --stone-400: #a8a29e;
+  --stone-500: #78716c;
+  --stone-600: #57534e;
+  --stone-700: #44403c;
+  --stone-800: #292524;
+  --stone-900: #1c1917;
+  --stone-950: #0c0a09;
+
+  /* ---------- Semantic foreground / background tokens ---------- */
+  --bg:         #ffffff;
+  --bg-muted:   var(--stone-100);
+  --bg-subtle:  var(--stone-50);
+  --surface:    #ffffff;
+  --surface-elevated: #ffffff;
+
+  --fg:         var(--stone-950);     /* rgb(12,10,9) — 4929× */
+  --fg-muted:   var(--stone-500);     /* rgb(120,113,108) — 2280× */
+  --fg-subtle:  var(--stone-400);
+  --fg-onBrand: #ffffff;
+
+  --border:         var(--stone-200); /* rgb(231,229,228) — 4101× */
+  --border-strong:  var(--stone-300);
+  --border-dashed:  var(--brand-purple-400);
+
+  --primary:         var(--brand-orange-500);
+  --primary-hover:   var(--brand-orange-600);
+  --primary-pressed: var(--brand-orange-700);
+  --primary-fg:      #ffffff;
+  --primary-surface: var(--brand-orange-surface);
+
+  --ai:         var(--brand-purple-500);
+  --ai-hover:   var(--brand-purple-600);
+  --ai-surface: var(--brand-purple-surface);
+
+  --ring: var(--brand-orange-500);
+
+  /* ---------- Radii ---------- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;   /* default input/button */
+  --radius-lg: 10px;
+  --radius-xl: 12px;  /* cards */
+  --radius-2xl: 14px; /* large media */
+  --radius-3xl: 16px; /* hero cards */
+  --radius-full: 9999px;
+
+  /* ---------- Spacing (4-px base) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-32: 128px;
+
+  /* ---------- Shadows (extracted from figma frames) ---------- */
+  --shadow-xs: 0 1px 2px 0 rgba(0,0,0,0.05);
+  --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.05), 0 1px 3px 0 rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.05);
+  --shadow-popover: 0 12px 24px -8px rgba(163,163,163,0.5);
+
+  /* ---------- Type tokens ---------- */
+  --font-sans:    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-ui:      "Geist", "Inter", system-ui, sans-serif;
+  --font-body:    "Roboto", "Inter", system-ui, sans-serif;
+  --font-mono:    "Geist Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  --font-accent:  "Caveat", "Inter", cursive;
+
+  /* Type scale */
+  --fs-display: 48px; --lh-display: 1.05;
+  --fs-h1: 36px; --lh-h1: 40px;
+  --fs-h2: 30px; --lh-h2: 36px;
+  --fs-h3: 24px; --lh-h3: 32px;
+  --fs-h4: 20px; --lh-h4: 28px;
+  --fs-h5: 18px; --lh-h5: 28px;
+  --fs-lead: 18px; --lh-lead: 2;
+  --fs-body: 16px; --lh-body: 1.6;
+  --fs-sm: 14px; --lh-sm: 20px;
+  --fs-xs: 12px; --lh-xs: 16px;
+  --fs-eyebrow: 12px;
+
+  /* Weights */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+}
+
+/* ---------- Semantic typography utility classes ---------- */
+.t-display { font-family: var(--font-display); font-size: var(--fs-display); line-height: var(--lh-display); font-weight: var(--fw-extrabold); letter-spacing: -0.02em; color: var(--fg); }
+.t-h1 { font-family: var(--font-display); font-size: var(--fs-h1); line-height: var(--lh-h1); font-weight: var(--fw-bold); letter-spacing: -0.01em; color: var(--fg); }
+.t-h2 { font-family: var(--font-display); font-size: var(--fs-h2); line-height: var(--lh-h2); font-weight: var(--fw-bold); color: var(--fg); }
+.t-h3 { font-family: var(--font-display); font-size: var(--fs-h3); line-height: var(--lh-h3); font-weight: var(--fw-bold); color: var(--fg); }
+.t-h4 { font-family: var(--font-display); font-size: var(--fs-h4); line-height: var(--lh-h4); font-weight: var(--fw-semibold); color: var(--fg); }
+.t-h5 { font-family: var(--font-ui);      font-size: var(--fs-h5); line-height: var(--lh-h5); font-weight: var(--fw-semibold); color: var(--fg); }
+.t-lead { font-family: var(--font-sans);  font-size: var(--fs-lead); line-height: var(--lh-lead); font-weight: var(--fw-medium); color: var(--fg-muted); }
+.t-body { font-family: var(--font-body);  font-size: var(--fs-body); line-height: var(--lh-body); color: var(--fg); }
+.t-body-muted { font-family: var(--font-body); font-size: var(--fs-body); line-height: var(--lh-body); color: var(--fg-muted); }
+.t-sm { font-family: var(--font-sans);    font-size: var(--fs-sm); line-height: var(--lh-sm); font-weight: var(--fw-medium); color: var(--fg); }
+.t-sm-muted { font-family: var(--font-sans); font-size: var(--fs-sm); line-height: var(--lh-sm); color: var(--fg-muted); }
+.t-xs { font-family: var(--font-sans);    font-size: var(--fs-xs); line-height: var(--lh-xs); color: var(--fg-muted); }
+.t-eyebrow { font-family: var(--font-mono); font-size: var(--fs-eyebrow); line-height: var(--lh-xs); font-weight: 300; text-transform: uppercase; letter-spacing: 0.05em; color: var(--fg-muted); opacity: 0.8; }
+.t-code { font-family: var(--font-mono); font-size: var(--fs-sm); line-height: var(--lh-sm); color: var(--fg); background: var(--bg-muted); padding: 2px 6px; border-radius: var(--radius-sm); }
+.t-accent { font-family: var(--font-accent); font-weight: 700; font-size: 32px; color: var(--primary); }
+
+/* ---------- Base element resets optional ---------- */
+.ds-body { background: var(--bg); color: var(--fg); font-family: var(--font-body); }
